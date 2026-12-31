@@ -15,7 +15,7 @@
     }
   ],
   "require": {
-    "biffbangpow/silverstripe-sortable-extension": "dev-master"
+    "biffbangpow/silverstripe-sortable-extension": "dev-cms-6"
   },
   "autoload": {
     "psr-4": {
